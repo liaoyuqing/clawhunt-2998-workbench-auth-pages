@@ -1,0 +1,13 @@
+# command: vite build
+# exit code: 0
+
+vite v5.4.11 building for production...
+transforming...
+✓ 3944 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                    0.40 kB │ gzip:  0.32 kB
+dist/assets/index-cvzOM45x.css    83.65 kB │ gzip:  9.53 kB
+dist/assets/browser-B8inCHKa.js  282.84 kB │ gzip: 89.31 kB
+dist/assets/index-CSJmwC3L.js    292.15 kB │ gzip: 98.55 kB
+✓ built in 19.34s

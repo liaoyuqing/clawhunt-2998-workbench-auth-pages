@@ -1,0 +1,61 @@
+# command: vitest run --reporter=verbose
+# exit code: 0
+
+
+ RUN  v2.1.8 .
+
+ ✓ src/__tests__/storage-guard.test.ts > 源码层面对 Web Storage 的约束 > 业务源码中不存在把令牌写入持久化存储的调用
+ ✓ src/__tests__/storage-guard.test.ts > 源码层面对 Web Storage 的约束 > 令牌模块只声明内存变量，且守卫正则能命中违规写法
+ ✓ src/__tests__/qr-and-activate.test.tsx > 扫码登录入口 > 按配置展示两个扫码入口
+ ✓ src/__tests__/qr-and-activate.test.tsx > 扫码登录入口 > 配置关闭时对应入口不渲染
+ ✓ src/__tests__/change-password.test.tsx > 首次改密页的 5 条实时规则 > 输入过程中实时展示 5 条规则，且规则代码与后端一一对应
+ ✓ src/__tests__/totp-setup.test.tsx > 二次验证绑定页 > 展示二维码，手动密钥默认隐藏，点击后显示
+ ✓ src/__tests__/totp-paste.test.tsx > AC2 粘贴 6 位验证码自动拆分并提交 > 粘贴 6 位数字后自动填满 6 个输入框并完成验证 324ms
+ ✓ src/__tests__/totp-setup.test.tsx > 二次验证绑定页 > 确认码不足 6 位时确认按钮不可点
+ ✓ src/__tests__/totp-paste.test.tsx > AC2 粘贴 6 位验证码自动拆分并提交 > 粘贴内容带空格与连字符时只保留数字
+ ✓ src/__tests__/change-password.test.tsx > 首次改密页的 5 条实时规则 > 逐条规则在密码满足时翻绿
+ ✓ src/__tests__/qr-and-activate.test.tsx > 扫码登录入口 > 点击扫码入口会请求授权地址并跳转
+ ✓ src/__tests__/recovery-ack.test.tsx > AC3 恢复码页勾选门禁 > 未勾选「我已保存」时继续按钮不可点，勾选后恢复可点 486ms
+ ✓ src/__tests__/change-password.test.tsx > 首次改密页的 5 条实时规则 > 命中弱口令清单时 weak_list 判定为不通过
+ ✓ src/__tests__/totp-paste.test.tsx > AC2 粘贴 6 位验证码自动拆分并提交 > 逐位输入第 6 位后同样自动提交
+ ✓ src/__tests__/recovery-ack.test.tsx > AC3 恢复码页勾选门禁 > 一次性展示 10 个恢复码，并提供 txt 下载入口
+ ✓ src/__tests__/change-password.test.tsx > 首次改密页的 5 条实时规则 > 包含集团代码时 contains_identity 判定为不通过
+ ✓ src/__tests__/token-storage.test.tsx > AC4 访问令牌只存内存 > 登录完成后 localStorage 与 sessionStorage 中都不存在访问令牌 768ms
+ ✓ src/__tests__/change-password.test.tsx > 首次改密页的 5 条实时规则 > 复用初始密码时 reused 判定为不通过
+ ✓ src/__tests__/qr-and-activate.test.tsx > 扫码回调绑定 > bind_required 时引导用账号密码完成绑定 411ms
+ ✓ src/__tests__/qr-and-activate.test.tsx > 扫码回调绑定 > 缺少授权码时给出可返回的错误态
+ ✓ src/__tests__/recovery-ack.test.tsx > AC3 恢复码页勾选门禁 > 勾选后点击继续会离开恢复码页
+ ✓ src/__tests__/totp-paste.test.tsx > AC2 粘贴 6 位验证码自动拆分并提交 > 验证码错误时清空输入并提示，可重新输入
+ ✓ src/__tests__/qr-and-activate.test.tsx > 激活页 > 有效令牌进入设置密码表单并展示规则
+ ✓ src/__tests__/change-password.test.tsx > 首次改密页的 5 条实时规则 > 规则未满足时提交被前端拦下并给出原因
+ ✓ src/__tests__/token-storage.test.tsx > AC4 访问令牌只存内存 > 刷新后内存令牌清空，页面回到未登录状态 442ms
+ ✓ src/__tests__/qr-and-activate.test.tsx > 激活页 > 密码不合格时提交被拦下，合格后激活成功 526ms
+ ✓ src/__tests__/qr-and-activate.test.tsx > 激活页 > 无效令牌显示失效提示
+ ✓ src/__tests__/login-lock.test.tsx > AC1 423 锁定与倒计时 > 连续 3 次密码错误后返回 423，页面显示倒计时且登录按钮禁用 1580ms
+ ✓ src/__tests__/change-password.test.tsx > 首次改密页的 5 条实时规则 > 服务端 422 返回的失败规则代码会被回显 626ms
+ ✓ src/__tests__/qr-and-activate.test.tsx > 登录后的工作台 > 完整登录链路进入工作台并显示内存令牌状态 459ms
+ ✓ src/__tests__/change-password.test.tsx > 首次改密页的 5 条实时规则 > 提交成功后进入完成态 489ms
+ ✓ src/__tests__/login-lock.test.tsx > AC1 423 锁定与倒计时 > 倒计时归零后按钮恢复可点，并可用正确密码登录 2393ms
+ ✓ src/__tests__/login-lock.test.tsx > AC1 423 锁定与倒计时 > 密码错误时统一提示「账号或密码错误」，不区分账号是否存在 374ms
+
+ Test Files  8 passed (8)
+      Tests  33 passed (33)
+   Start at  15:07:33
+   Duration  22.64s (transform 6.79s, setup 3.89s, collect 100.76s, tests 11.90s, environment 5.61s, prepare 946ms)
+
+(node:45924) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25616) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:37656) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:53644) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:45896) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:54580) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:53672) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:47052) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)

@@ -1,0 +1,10 @@
+fresh profile baseline: {"localStorageEntries":0,"sessionStorageEntries":0,"keys":[]}
+attempt 1 -> 账号或密码错误
+attempt 2 -> 账号或密码错误
+attempt 3 -> 登录失败次数过多，账号已被临时锁定剩余 00:30
+countdown: 剩余 00:29 | submit disabled: true
+setup code after paste: 123456
+recovery gate: {"continueDisabled":true,"continueTag":"BUTTON","checkboxChecked":false,"codes":10}
+after password step: /login/totp?challenge=chal_1
+after totp paste: /workbench
+storage dump: {"path":"/workbench","localStorageKeys":[],"sessionStorageKeys":[],"localStorageEntryCount":0,"sessionStorageEntryCount":0,"cookieReadableLength":0,"tokenInStorage":false,"tokenState":"内存中存在（未落盘）","workbench":"已登录：示例运营专员（demo.operator）"}
